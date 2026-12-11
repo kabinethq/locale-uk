@@ -176,5 +176,6 @@
   "Saved, then changed: tick to save this": "Збережено, але змінено: позначте, щоб зберегти поточне",
   "Column widths": "Ширина колонок",
   "{choice}: saved.": "{choice}: збережено.",
-  "{choice}: forgotten.": "{choice}: забуто."
+  "{choice}: forgotten.": "{choice}: забуто.",
+  "{label} period": "{label}: період"
 }
