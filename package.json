@@ -1,6 +1,6 @@
 {
   "name": "@kabinet/locale-uk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ukrainian for the kabinet panel: a language pack, built in or installed at runtime, no rebuild.",
   "license": "MIT",
   "homepage": "https://kabinethq.com/guide/frontend#languages",
