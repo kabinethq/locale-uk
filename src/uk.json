@@ -128,8 +128,6 @@
   "max": "до",
   "{label} min": "{label}, від",
   "{label} max": "{label}, до",
-  "{label} from": "{label}, з",
-  "{label} to": "{label}, по",
   "{label}: range": "{label}: період",
   "Attach": "Прив'язати",
   "Attach {label}": "Прив'язати: {label}",
@@ -177,5 +175,8 @@
   "Column widths": "Ширина колонок",
   "{choice}: saved.": "{choice}: збережено.",
   "{choice}: forgotten.": "{choice}: забуто.",
-  "{label} period": "{label}: період"
+  "{label} period": "{label}: період",
+  "Open calendar": "Відкрити календар",
+  "Previous month": "Попередній місяць",
+  "Next month": "Наступний місяць"
 }
