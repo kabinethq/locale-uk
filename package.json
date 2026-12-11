@@ -1,0 +1,25 @@
+{
+  "name": "@kabinet/locale-uk",
+  "version": "0.1.0",
+  "description": "Ukrainian for the kabinet panel: a language pack, built in or installed at runtime, no rebuild.",
+  "license": "MIT",
+  "homepage": "https://kabinethq.com/guide/frontend#languages",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kabinethq/locale-uk.git"
+  },
+  "keywords": ["kabinet", "i18n", "ukrainian", "locale"],
+  "type": "module",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.js" },
+    "./uk.json": "./src/uk.json"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "prepack": "node build.mjs"
+  },
+  "files": ["src", "dist", "build.mjs", "README.md", "LICENSE"],
+  "publishConfig": {
+    "access": "public"
+  }
+}
