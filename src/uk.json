@@ -134,6 +134,8 @@
   "Detach": "Відв'язати",
   "Detach {record}": "Відв'язати {record}",
   "{record} detached.": "{record} відв'язано.",
+  "Edit link": "Змінити зв'язок",
+  "Edit link of {record}": "Змінити зв'язок: {record}",
   "Bold": "Жирний",
   "Italic": "Курсив",
   "Heading": "Заголовок",
