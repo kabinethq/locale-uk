@@ -182,5 +182,8 @@
   "{label} period": "{label}: період",
   "Open calendar": "Відкрити календар",
   "Previous month": "Попередній місяць",
-  "Next month": "Наступний місяць"
+  "Next month": "Наступний місяць",
+  "This record was changed by someone else.": "Цей запис змінив хтось інший.",
+  "The panel could not load: {error}": "Панель не завантажилась: {error}",
+  "Retry": "Спробувати ще"
 }
